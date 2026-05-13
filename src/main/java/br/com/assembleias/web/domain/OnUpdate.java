@@ -1,0 +1,5 @@
+package br.com.assembleias.web.domain;
+
+public interface OnUpdate {
+
+}
